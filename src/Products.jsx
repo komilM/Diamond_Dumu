@@ -19,6 +19,8 @@ import Goldwatch from "./assets/GoldWatch.png"
 import DiamondWatch from "./assets/DiamondWatch.png"
 import GDearing from "./assets/GDEaring.png"
 import GoldSet from "./assets/GoldSet.png"
+import EmeraldSet from "./assets/EmeraldSet.png"
+import Goldset1 from "./assets/GoldSet1.png"
 
 // Rasmlar: MockAPI dagi "image" qiymati : import qilingan rasm
 const localImages = {
@@ -39,7 +41,9 @@ const localImages = {
     Goldwatch,
     DiamondWatch,
     GDearing,
-    GoldSet
+    GoldSet,
+    EmeraldSet,
+    Goldset1,
 };
 
 const getImage = (p) => localImages[p.image] || "";
